@@ -14,21 +14,26 @@ hide_streamlit_style = """
             #MainMenu {visibility: hidden;}
             footer {visibility: hidden;}
             header {visibility: hidden;}
+            
+            /* Main Background - Changed to White */
             .stApp {
-                background-color: #0E1117;
-                color: #FAFAFA;
+                background-color: #FFFFFF;
+                color: #262730;
             }
-            /* Style the Radio Selection Box */
+            
+            /* Style the Radio Selection Box - Changed to Light Gray */
             .stRadio {
-                background-color: #161920;
+                background-color: #F0F2F6;
                 padding: 30px;
                 border-radius: 15px;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
             }
+            
             div[data-testid="stMarkdownContainer"] h1 {
                 text-align: center;
                 font-weight: 300;
                 letter-spacing: 2px;
+                color: #000000;
             }
             </style>
             """
