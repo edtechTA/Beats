@@ -35,16 +35,15 @@ hide_streamlit_style = """
 st.markdown(hide_streamlit_style, unsafe_allow_html=True)
 
 # 3. Audio Stations Configuration
-# Note: Slipstream Music links cannot be embedded directly due to copyright/tech restrictions.
-# These links are high-quality, long-duration, royalty-free alternatives.
+# UPDATED: All links are now direct MP3s from Pixabay (same source as the one that worked for you).
 stations = {
-    "☕ Lo-Fi Study (Chill Beats)": "https://assets.mixkit.co/music/preview/mixkit-night-sky-hip-hop-970.mp3",
-    "🌙 Lo-Fi Night (Deep Focus)": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3",
-    "🌌 Deep Space (Brown Noise)": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Brown_noise.ogg",
-    "🌧️ Heavy Rain (Loop)": "https://assets.mixkit.co/sfx/preview/mixkit-light-rain-loop-1253.mp3",
-    "🎹 Melancholic Piano": "https://assets.mixkit.co/music/preview/mixkit-silent-descent-614.mp3",
-    "🌲 Forest Ambience": "https://assets.mixkit.co/sfx/preview/mixkit-forest-bird-singing-1211.mp3",
-    "🌊 Ocean Waves": "https://assets.mixkit.co/sfx/preview/mixkit-sea-waves-loop-1196.mp3"
+    "☕ Lo-Fi Study (Chill Beats)": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3",
+    "🌙 Lo-Fi Night (Deep Focus)": "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d46e373b75.mp3",
+    "🌧️ Heavy Rain (Noise Block)": "https://cdn.pixabay.com/download/audio/2022/07/04/audio_9b659c258e.mp3",
+    "🎹 Melancholic Piano": "https://cdn.pixabay.com/download/audio/2022/03/10/audio_c8c8a73467.mp3",
+    "🌲 Forest Ambience": "https://cdn.pixabay.com/download/audio/2021/09/06/audio_3345151f15.mp3",
+    "🌊 Ocean Waves": "https://cdn.pixabay.com/download/audio/2021/08/09/audio_03d697813a.mp3",
+    "🚀 Brown Noise (Static)": "https://cdn.pixabay.com/download/audio/2021/08/09/audio_8ed5400d98.mp3"
 }
 
 # 4. App Layout
